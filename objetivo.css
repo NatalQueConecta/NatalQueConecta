@@ -80,18 +80,17 @@ h1{
     text-align: center;
     justify-content: center;
     color: var(--vermelho);
+    padding-top: 25px;
 }
-
-
-
-
-
-
-
-
-
-
-
+.apresentacao{
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    color: var(--verde);
+    width: 70%;
+    padding-top: 60px;
+    font-weight: 600;
+}
 footer {
     height: auto;
     background-color: var(--verde);
