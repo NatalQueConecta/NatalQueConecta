@@ -10,5 +10,6 @@ Ferramentas utilizadas: HTML e CSS.
 Ferramentas utilizadas: HTML e CSS.  
 - Flexbox e MediaQuery@  
 4- Adição das fotos feitas em sala de aula do projeto, na pagina da galeria. 20/11/2026.
+  
 5 - Adicionada página relatorio e novas imagens à galeria. 12/11/2026.
 
